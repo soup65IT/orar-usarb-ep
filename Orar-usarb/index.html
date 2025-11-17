@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orarul Cursurilor - USARB (Static)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-container">
+        </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="header-title">Orarul Cursurilor</h1>
+        </header>
+
+        <section class="controls-area">
+            <div class="button-group">
+                <button class="control-button active">Grupe</button>
+                <button class="control-button">Profesori</button>
+                <button class="control-button">Aule</button>
+            </div>
+            
+            <div class="student-mode">
+                <span>Regim pentru student</span>
+                <div class="checkbox-box"></div>
+            </div>
+
+            <div class="search-section">
+                <div class="search-input-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" class="search-input" value="IS11Z" placeholder="Căutați">
+                    <button class="clear-button">×</button>
+                </div>
+                <div class="selected-group">IS11Z</div>
+            </div>
+            
+            <div class="dropdown-control">
+                <span>Duminica</span>
+                <span class="arrow-icon">↕</span>
+            </div>
+            
+            <div class="dropdown-control">
+                <span>Săptămîna</span>
+                <span class="arrow-icon">↕</span>
+            </div>
+
+            <div class="timetable-grid-controls">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>L</th>
+                            <th class="week-number">1</th>
+                            <th class="week-number">2</th>
+                            <th class="week-number">3</th>
+                            <th class="week-number">4</th>
+                            <th class="week-number">5</th>
+                            <th class="week-number">6</th>
+                            <th class="week-number">7</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Ma</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td>Mi</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td>J</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td>V</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td>S</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                        <tr><td>D</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="footer-legend">
+                <p>P- Protejare S- Seminar L- Laborator PC- Proiect de Curs</p>
+            </div>
+        </section>
+
+        <section class="main-timetable-area">
+            <div class="university-header">
+                <img src="img/logo_usarb.png" alt="Logo USARB" class="usarb-logo"> <h2>UNIVERSITATEA DE STAT „ALECU RUSSO” DIN BĂLȚI</h2>
+            </div>
+            
+            <div class="schedule-grid">
+                <div class="time-column">
+                    <div class="time-slot">8:00<span>9:30</span></div>
+                    <div class="time-slot">9:45<span>11:15</span></div>
+                    <div class="time-slot">11:30<span>13:00</span></div>
+                    <div class="time-slot">13:15<span>14:45</span></div>
+                    <div class="time-slot">15:00<span>16:30</span></div>
+                    <div class="time-slot">16:45<span>18:15</span></div>
+                    <div class="time-slot">18:30<span>20:00</span></div>
+                </div>
+                <div class="schedule-column">
+                    <div class="timetable-cell"></div>
+                    <div class="timetable-cell"></div>
+                    <div class="timetable-cell"></div>
+                    <div class="timetable-cell"></div>
+                    <div class="timetable-cell"></div>
+                    <div class="timetable-cell"></div>
+                    <div class="timetable-cell"></div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
